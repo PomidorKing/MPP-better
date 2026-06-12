@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="16"
+      stylesheets="@global-styles.css"
+      style="-fx-background-color: #0f0f23;"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.jtjmpm.desktop.controller.LobbyController"
+      prefWidth="380" prefHeight="320">
+
+    <padding><Insets top="40" right="40" bottom="40" left="40"/></padding>
+
+    <!-- Title -->
+    <Label text="[ LOBBY ]" styleClass="pixel-title"/>
+
+    <Region styleClass="pixel-divider" maxWidth="200"/>
+
+    <!-- Field label + input -->
+    <Label text="LOBBY NAME" styleClass="pixel-label"/>
+    <TextField fx:id="lobbyNameInput" promptText="enter lobby name"
+               maxWidth="200" styleClass="pixel-input"/>
+
+    <Region prefHeight="4"/>
+
+    <!-- Actions -->
+    <Button text="[ CREATE LOBBY ]" onAction="#onCreateLobby"
+            maxWidth="200" styleClass="pixel-button"/>
+    <Button text="[ JOIN LOBBY ]"   onAction="#onJoinLobby"
+            maxWidth="200" styleClass="pixel-button-secondary"/>
+
+    <!-- Error / status message -->
+    <Label fx:id="statusLabel" text="" styleClass="pixel-error" maxWidth="200"
+           style="-fx-alignment: center;"/>
+
+</VBox>
