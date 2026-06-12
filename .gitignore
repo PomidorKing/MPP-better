@@ -29,3 +29,5 @@ replay_pid*
 ### WEB ###
 node_modules/
 WEB/dist/
+
+.DS_Store
