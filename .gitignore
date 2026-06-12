@@ -25,3 +25,7 @@ hs_err_pid*
 replay_pid*
 
 .idea
+
+### WEB ###
+node_modules/
+WEB/dist/

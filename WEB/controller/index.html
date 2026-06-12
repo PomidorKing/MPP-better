@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>MPP Controller</title>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <div id="app">
+      <section id="screen-start" class="screen">
+        <h1 class="title">MUSIMY POWAŻNIE<br />POROZMAWIAĆ</h1>
+        <div class="subtitle">WAND CONTROLLER</div>
+        <div id="connection-status" class="status-line">API: CONNECTING...</div>
+        <div id="sensor-status" class="status-line">MOTION SENSOR: NOT CHECKED</div>
+        <button id="sensor-button" class="pixel-button primary">START</button>
+        <div id="lobby-form" class="hidden">
+          <input
+            id="lobby-name-input"
+            class="pixel-input"
+            type="text"
+            placeholder="LOBBY NAME"
+            autocomplete="off"
+            maxlength="24"
+          />
+          <div class="button-row">
+            <button id="join-button" class="pixel-button">JOIN</button>
+            <button id="create-button" class="pixel-button">CREATE</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="screen-spells" class="screen">
+        <div id="lobby-title" class="subtitle">LOBBY</div>
+        <div id="players-status" class="status-line">WAITING FOR OPPONENT...</div>
+        <div id="selection-status" class="status-line">SELECTED 0/4</div>
+        <div id="spells-grid"></div>
+        <button id="ready-button" class="pixel-button primary" disabled>READY</button>
+      </section>
+
+      <section id="screen-game" class="screen">
+        <div id="hud">
+          <div class="hud-side">
+            <div class="hud-label">YOU</div>
+            <div class="bar hp"><div id="me-hp-bar" class="bar-fill"></div></div>
+            <div class="bar mana"><div id="me-mana-bar" class="bar-fill"></div></div>
+            <div class="hud-text"><span id="me-hp-text">200 HP</span> <span id="me-mana-text">20 MP</span></div>
+          </div>
+          <div id="wins-status" class="hud-center">WINS 0 : 0</div>
+          <div class="hud-side">
+            <div class="hud-label">ENEMY</div>
+            <div class="bar hp"><div id="enemy-hp-bar" class="bar-fill"></div></div>
+            <div class="hud-text"><span id="enemy-hp-text">200 HP</span></div>
+          </div>
+        </div>
+        <div id="pattern-box">
+          <canvas id="pattern-canvas"></canvas>
+          <div id="pattern-name" class="status-line"></div>
+        </div>
+        <div id="spell-buttons"></div>
+        <div id="countdown-overlay" class="big-overlay hidden"></div>
+        <div id="gameover-overlay" class="full-overlay hidden">
+          <div id="gameover-title" class="title">GAME OVER</div>
+          <button id="restart-button" class="pixel-button primary">BACK TO LOBBY</button>
+        </div>
+      </section>
+    </div>
+    <div id="toasts"></div>
+    <div id="disconnect-overlay" class="full-overlay hidden">
+      <div class="title">CONNECTION LOST</div>
+      <button id="reload-button" class="pixel-button primary">RECONNECT</button>
+    </div>
+  </body>
+</html>

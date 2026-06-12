@@ -1,0 +1,20 @@
+{
+  "devServerPort": 5173,
+  "apiWsPort": 3000,
+  "wsPath": "/ws",
+  "wsUrlQueryParam": "ws",
+  "spellLoadoutSize": 4,
+  "maxMoveSamples": 4096,
+  "vibrationMs": 120,
+  "gameOverVibrationMs": 400,
+  "toastDurationMs": 2600,
+  "countdownFlashMs": 900,
+  "patternPreview": {
+    "canvasSize": 220,
+    "padding": 16,
+    "lineWidth": 4,
+    "strokeColor": "#f0e68c",
+    "startDotColor": "#3fb950",
+    "startDotRadius": 6
+  }
+}
